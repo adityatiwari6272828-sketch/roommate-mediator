@@ -1,0 +1,22 @@
+Most AI agents are amnesiac. They start from zero at every inference.
+
+I built a conflict mediator that learns. It uses Hindsight to retain facts, then recalls using 4 strategies in parallel: temporal, semantic, keyword, graph. Concrete result: the agent identifies "70% of conflicts spike on Mondays" and reasons based on actual patterns.
+
+Before: Generic recommendations from templates.
+After: "Bob exhausts after evening shifts. Suggest batch dishwashing instead of criticism." Memory changes output fundamentally.
+
+Technical takeaways:
+
+1. Multi-strategy retrieval > single search. Temporal finds time clusters. Semantic finds conceptual similarity. Graph surfaces relationship patterns. Four strategies fused together beat any single method.
+
+2. Configuration is reasoning code. Mission, directives, disposition aren't cosmetic. They're reasoning priors. Same conflict data generates different recommendations based on configured empathy vs. skepticism.
+
+3. Stateless agents can't learn. Problem isn't LLM reasoning—it's continuity. Without persistent memory, every session restarts learning from scratch.
+
+4. Local + remote analysis wins. Fast local pattern detection + Hindsight's retrieval = better results than either alone.
+
+5. Personality matters. An agent that remembers is only useful if it remembers *through a consistent lens*. Configuration ensures reasoning stays coherent across memory recalls.
+
+The shift: agents that actually learn across sessions, not just forget faster.
+
+#AIAgents #AgentMemory #Hindsight #LLM #AI
