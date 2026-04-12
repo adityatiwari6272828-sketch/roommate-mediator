@@ -1,0 +1,9 @@
+# Core dependencies
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+requests>=2.31.0
+colorama>=0.4.6
+
+# Optional: Hindsight SDK for production deployment
+# hindsight-sdk>=0.1.0  # Will be available when Hindsight is released
+# For now, the project works with mock Hindsight for development/testing

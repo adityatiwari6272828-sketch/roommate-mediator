@@ -1,0 +1,18 @@
+{
+  "household_id": "apartment_123",
+  "address": "456 Elm Street, Apt 3B",
+  "roommates": ["Alice", "Bob"],
+  "lease_start": "2024-01-01",
+  "lease_end": "2024-12-31",
+  "shared_spaces": ["kitchen", "living_room", "bathroom", "hallway"],
+  "private_spaces": {
+    "Alice": "master_bedroom",
+    "Bob": "second_bedroom"
+  },
+  "common_rules": [
+    "Quiet hours: 10 PM - 8 AM",
+    "Shared kitchen cleaning: rotate weekly",
+    "Guest policy: 24-hour notice preferred",
+    "Temperature: maintain 68-72°F consensus"
+  ]
+}

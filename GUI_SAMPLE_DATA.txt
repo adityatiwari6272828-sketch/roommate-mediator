@@ -1,0 +1,129 @@
+"""
+SAMPLE DATA & SCENARIOS FOR ROOMMATE MEDIATOR GUI
+==================================================
+
+Copy-paste these scenarios into the GUI to test all features.
+
+=== SETUP ===
+Household ID: apartment_456
+Roommates: Alice,Bob
+
+
+=== SCENARIO 1: DISHES CONFLICT ===
+
+LOG CONFLICT #1:
+- Person A: Alice
+- Person B: Bob
+- Topic: dishes
+- Severity: medium
+- Description: Bob leaves dirty dishes in sink for days without washing
+- Context: Alice finds them every morning before work
+
+
+LOG CONFLICT #2:
+- Person A: Bob
+- Person B: Alice
+- Topic: dishes
+- Severity: low
+- Description: Alice criticizes Bob's cleaning methods
+- Context: Bob was trying to help but did it his own way
+
+
+=== SCENARIO 2: NOISE CONFLICT ===
+
+LOG CONFLICT #3:
+- Person A: Bob
+- Person B: Alice
+- Topic: noise
+- Severity: high
+- Description: Bob plays video games loudly until 2 AM on weeknights
+- Context: Alice has early meetings and can't sleep
+
+
+LOG CONFLICT #4:
+- Person A: Alice
+- Person B: Bob
+- Topic: noise
+- Severity: low
+- Description: Alice vacuums apartment at 8 AM on weekends
+- Context: Bob likes to sleep in
+
+
+=== SCENARIO 3: CLEANLINESS CONFLICT ===
+
+LOG CONFLICT #5:
+- Person A: Alice
+- Person B: Bob
+- Topic: cleanliness
+- Severity: medium
+- Description: Common areas (bathroom, kitchen) not cleaned regularly
+- Context: Alice is very clean, Bob is more relaxed about it
+
+
+LOG CONFLICT #6:
+- Person A: Bob
+- Person B: Alice
+- Topic: cleanliness
+- Severity: low
+- Description: Alice reorganizes Bob's stuff without asking
+- Context: Bob feels his space is being invaded
+
+
+=== SCENARIO 4: PERSONAL SPACE ===
+
+LOG CONFLICT #7:
+- Person A: Alice
+- Person B: Bob
+- Topic: personal_space
+- Severity: low
+- Description: Bob sometimes borrows Alice's snacks without asking
+- Context: First time it happened, just a minor annoyance
+
+
+=== GET RECOMMENDATIONS (After logging some conflicts) ===
+
+Query Pair 1: Alice ↔ Bob (for dishes)
+Query Pair 2: Bob ↔ Alice (for noise)
+Query Pair 3: Alice ↔ Bob (for cleanliness)
+
+
+=== EXPECTED RESULTS ===
+
+After logging conflicts, you should see:
+✅ In Recommendations tab:
+   - Primary issues identified
+   - Mediation strategies
+   - Success probability based on patterns
+   - Evidence from past similar cases
+
+✅ In Insights tab:
+   - Total conflicts: 7
+   - Conflict pairs: Alice ↔ Bob
+   - Top issues: dishes, noise, cleanliness
+   - Household health score
+
+✅ In History tab:
+   - Timeline of all conflicts
+   - Resolution status
+   - Severity levels
+
+
+=== TIPS ===
+
+1. Log conflicts in order (they simulate a week's worth)
+2. Wait a few seconds between conflicts to see pattern detection
+3. Try getting recommendations for different pairs
+4. Check Insights after logging each group (dishes, noise, etc.)
+5. The system learns - later recommendations improve as more data is logged
+6. Try custom scenarios - make up your own conflicts!
+
+=== ADVANCED: Custom Conflicts ===
+
+Feel free to log your own conflicts:
+- Person A: [Any roommate name]
+- Person B: [Different roommate name]
+- Topic: [dishes|noise|cleanliness|personal_space|cooking|temperature|guests|other]
+- Severity: [low|medium|high|critical]
+- Description: [Be specific about what happened]
+- Context: [Why did it happen? Any triggers?]
+"""

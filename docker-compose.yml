@@ -1,0 +1,48 @@
+version: "3.8"
+
+services:
+  # Hindsight Memory Server (local deployment)
+  hindsight:
+    image: vectorize-io/hindsight:latest
+    container_name: hindsight-memory-server
+    ports:
+      - "8000:8000"
+    environment:
+      - LOG_LEVEL=INFO
+      - ENABLE_MONITORING=true
+    volumes:
+      - hindsight_data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  # Optional: PostgreSQL for extended storage
+  postgres:
+    image: postgres:15-alpine
+    container_name: hindsight-postgres
+    environment:
+      POSTGRES_DB: hindsight
+      POSTGRES_USER: hindsight
+      POSTGRES_PASSWORD: hindsight_secure_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hindsight"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  hindsight_data:
+    driver: local
+  postgres_data:
+    driver: local
+
+networks:
+  default:
+    name: hindsight-network
